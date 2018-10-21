@@ -1,3 +1,7 @@
 **(Real time object detection using tensorflow by webcam on windows 10)**
 
 > https://www.youtube.com/watch?v=LZHTiTDrlo8
+
+**(best in edureka best in object detetcion)**
+
+> https://www.edureka.co/blog/tensorflow-object-detection-tutorial/
