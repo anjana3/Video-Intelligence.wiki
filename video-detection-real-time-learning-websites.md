@@ -9,3 +9,7 @@
 **(object detection in** live )**
 
 > https://towardsdatascience.com/real-time-and-video-processing-object-detection-using-tensorflow-opencv-and-docker-2be1694726e5
+
+**(Processing Video, to do Face Recognition with Go and Python)**
+
+> https://blog.machinebox.io/processing-video-to-do-face-recognition-with-go-and-python-298275a26095
