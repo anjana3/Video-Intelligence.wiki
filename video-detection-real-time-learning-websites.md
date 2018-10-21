@@ -2,6 +2,10 @@
 
 > https://www.youtube.com/watch?v=LZHTiTDrlo8
 
-**(best in edureka best in object detetcion)**
+**(best in edureka best in object***** detetcion)**
 
 > https://www.edureka.co/blog/tensorflow-object-detection-tutorial/
+
+**(object detection in** live )**
+
+> https://towardsdatascience.com/real-time-and-video-processing-object-detection-using-tensorflow-opencv-and-docker-2be1694726e5
