@@ -8,3 +8,7 @@
 
 **(Image Classification using Feedforward Neural Network in Keras**
 > https://www.learnopencv.com/image-classification-using-feedforward-neural-network-in-keras/
+
+**best for learn object detection****is **
+
+> https://www.edureka.co/blog/tensorflow-object-detection-tutorial/
