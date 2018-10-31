@@ -13,3 +13,6 @@
 
 > https://www.edureka.co/blog/tensorflow-object-detection-tutorial/
 
+**(best detailed *****explanation for image-classification)**
+
+> https://www.learnopencv.com/image-classification-using-convolutional-neural-networks-in-keras/
