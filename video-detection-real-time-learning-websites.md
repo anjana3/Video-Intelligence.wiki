@@ -13,3 +13,7 @@
 **(Processing Video, to do Face Recognition with Go and Python)**
 
 > https://blog.machinebox.io/processing-video-to-do-face-recognition-with-go-and-python-298275a26095
+
+**(complete video tutorial for object detection)**
+
+> https://www.youtube.com/watch?v=MoMjIwGSFVQ
